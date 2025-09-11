@@ -160,18 +160,7 @@ if (!isset($_SESSION['id_usuario'])) {
                     </tr>";
        
 
-    // Mostrar el botón solo si está programada
-    if (strtolower(trim($row['nombre_estado'])) === 'programada') {
-        echo "<tr><td colspan='6'>
-            <form action='../controllers/cancelarCita.php' method='post' onsubmit='return confirm(\"¿Estás seguro de cancelar esta cita?\");'>
-                <input type='hidden' name='id_cita' value='{$row['id_citas_agendadas']}'>
-                <div class='mb-2'>
-                    <textarea name='motivo' required placeholder='Motivo de la cancelación' class='form-control'></textarea>
-                </div>
-                <button type='submit' class='btn btn-danger'>Cancelar cita</button>
-            </form>
-        </td></tr>";
-        }
+   
     }
 } else {
     echo "<tr><td colspan='6' class='text-center'>No tienes citas agendadas</td></tr>";

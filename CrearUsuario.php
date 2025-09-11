@@ -110,35 +110,35 @@
         <h1>Creative Smile</h1>
         <a href="index.html">Inicio</a>
         <a href="login.php">Iniciar Sesión</a>
-        <a href= "crearUsuario.php">Registrarse</a>
+        <a href= "crearUsuario.php"> registrarse</a>
         <a href="index.html#nosotros">Nosotros</a>
-        <a href="Equipo.html">Equipo</a>
+        <a href="Equipo.html">equipo</a>
         
     </header>
 
     <div class="form-container">
         <h2>Crear Cuenta</h2>
         <form action="" method="POST" enctype="multipart/form-data">
-            <label for="id_usuario">Identificación: </label>
+            <label for="id_usuario">Identificación:</label>
             <input type="number" id="id_usuario" name="id" placeholder="Ingrese su identificación" required />
 
-            <label for="nombre">Nombre: </label>
+            <label for="nombre">Nombre:</label>
             <input type="text" id="nombre" name="nom" placeholder="Ingrese su nombre" required />
 
-            <label for="apellido">Apellido: </label>
+            <label for="apellido">Apellido:</label>
             <input type="text" id="apellido" name="ape" placeholder="Ingrese su apellido" required />
 
             <label for="direccion">Dirección:</label>
             <input type="text" id="direccion" name="Dir" placeholder="Ingrese su dirección" required />
 
-            <label for="fecha_de_nacimiento">Fecha de Nacimiento: </label>
+            <label for="fecha_de_nacimiento">Fecha de Nacimiento:</label>
             <input type="date" id="fecha_de_nacimiento" name="fec" required />
             
         
 
-      <label for="tipo_identificacion">Tipo de identificación</label>
+      <label for="tipo_identificacion">tipo de identificacion</label>
       <select name="tip" id="tipo_identificacion">
-        <option value="" >Seleccione su tipo de identificacion</option>
+        <option value="" >seleccion tipo de identificacion</option>
         <option value="tarjeta_identidad">tarjeta_identidad</option>
         <option value="cedula_ciudadania">Cédula de Ciudadanía</option>
         <option value="cedula_extranjera">Cédula Extranjera</option>
@@ -146,20 +146,20 @@
         </select>
         
 
-            <label for="correo">Correo: </label>
+            <label for="correo">Correo:</label>
             <input type="email" id="correo" name="cor" placeholder="Ingrese su correo" required />
 
     
       <label for="">sexo</label>
       <select name="sex" id="sexo">
-        <option value="" >Eliga el género</option>
-        <option value="masculino">Masculino</option>
-        <option value="femenino">Femenino</option>
-        <option value="otro">Otro</option>
+        <option value="" >Eliga el genero</option>
+        <option value="masculino">masculino</option>
+        <option value="femenino">femenino</option>
+        <option value="otro">otro</option>
         </select>
         
 
-            <label for="contrasena">Contraseña: </label>
+            <label for="contrasena">Contraseña:</label>
             <input type="password" id="contrasena" name="con" placeholder="Ingrese su contraseña" required />
 
             <button type="submit" name="registrar" value="ok">Registrar</button>
